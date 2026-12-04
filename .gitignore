@@ -1,0 +1,4 @@
+build/
+*.o
+*.log
+wfss_census.txt
